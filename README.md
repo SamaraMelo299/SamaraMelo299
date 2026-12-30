@@ -1,57 +1,59 @@
-# Hi, I'm Samara Melo ツ
+# Olá, eu sou a Samara Melo ツ
 
-🚀 **Full Stack Developer Jr. | JavaScript, Node.js, React & APIs**  
-🇧🇷 Brazil
+🚀 **Analista de Sistemas | TOTVS Protheus, ADVPL, MVC e SQL**  
+🇧🇷 Brasil
 
-I build web applications, REST APIs, and full stack solutions with **JavaScript**, combining responsive interfaces, backend logic, and practical problem-solving.
+Trabalho com sustentação e administração de sistemas **TOTVS Protheus**, conectando análise técnica, regra de negócio e as necessidades reais dos usuários.
 
-My background in technical support strengthened my ability to troubleshoot, understand systems, and work with real user needs — skills that now help me create software with more clarity, organization, and reliability.
+Minha experiência em suporte técnico fortaleceu minha capacidade de investigar problemas, entender sistemas e encontrar a causa raiz com clareza, organização e confiabilidade.
 
-Currently, I’m focused on deepening my knowledge in **Node.js**, **API integrations**, **databases**, and modern frontend development with **React**, while continuously building projects and improving my portfolio.
+Atualmente, estou aprofundando meus conhecimentos em **ADVPL**, **MVC**, **SQL** e no dicionário de dados do Protheus, construindo projetos práticos em ambiente local de teste e concluindo minha graduação em Análise e Desenvolvimento de Sistemas.
 
 ---
 
-## 🌐 Connect with me
+## 🌐 Conecte-se comigo
 
 <p align="left">
   <a href="https://github.com/SamaraMelo299">
     <img src="https://img.shields.io/badge/GitHub-SamaraMelo299-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://linkedin.com/in/samara-melo-262941187/">
+  <a href="https://linkedin.com/in/samara-melo2999/">
     <img src="https://img.shields.io/badge/LinkedIn-Samara%20Melo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 🧠 About Me
+## 🧠 Sobre mim
 
-- ⚡ Full Stack Developer Jr. focused on **JavaScript**
-- 🌐 Build REST APIs with **Node.js** and **Express**
-- ⚛️ Create responsive interfaces with **React**, **HTML**, and **CSS**
-- 🗄️ Work with **MongoDB** and **SQL**
-- 🔌 Interested in **API integrations**, backend structure, and real-world applications
-- 🖥️ Technical support background applied to problem-solving and systems understanding
-- 📚 Constantly improving through projects, study, and hands-on practice
+- ⚡ Analista de Sistemas com foco em **TOTVS Protheus**
+- 🛠️ Trabalho com **Configurador (SIGACFG)**, dicionário de dados, tabelas e campos
+- 🧩 Estudo e pratico rotinas em **ADVPL** e **MVC**
+- 🗄️ Escrevo consultas **SQL** para análise e relatórios
+- 🔌 Base em **JavaScript**, **Node.js** e **APIs REST**
+- 🖥️ Experiência em suporte técnico aplicada à resolução de problemas e ao entendimento de sistemas
+- 📚 Em constante evolução por meio de projetos, estudos e prática
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tecnologias
 
-### Backend
+### ERP e Desenvolvimento
+![TOTVS Protheus](https://img.shields.io/badge/TOTVS%20Protheus-0A66C2?style=for-the-badge)
+![ADVPL](https://img.shields.io/badge/ADVPL-181717?style=for-the-badge)
+![MVC](https://img.shields.io/badge/MVC-181717?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+### Base Web
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-
-### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Tools
+### Ferramentas
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
@@ -61,40 +63,40 @@ Currently, I’m focused on deepening my knowledge in **Node.js**, **API integra
 
 ---
 
-## 📈 Currently Improving
+## 📈 Em evolução
 
-- Advanced **Node.js**
-- **API integrations** and backend architecture
-- Best practices with **React**
-- Clean code and scalable project structure
-- Full stack application development
-
----
-
-## 🎯 Career Goals
-
-- Full Stack Developer Jr
-- Backend Developer Jr with **Node.js**
-- Opportunities focused on **JavaScript**, **APIs**, and web development
+- Desenvolvimento **ADVPL** e **MVC** no Protheus
+- **SQL** para consultas, análises e relatórios
+- Dicionário de dados, parâmetros e controle de acessos no Protheus
+- **TLPP** e integrações
+- Código limpo e estrutura organizada de projetos
 
 ---
 
-## 💡 Professional Profile
+## 🎯 Objetivos de carreira
 
-I’m currently studying **Systems Analysis and Development** and building my path in software development through practical projects, portfolio development, and continuous learning.
-
-I’m especially interested in creating applications that combine **good user experience**, **organized backend logic**, and **real functionality**. My goal is to grow consistently as a developer and contribute with dedication, curiosity, and clear thinking.
-
----
-
-## 💭 Philosophy
-
-> _"Technology is not just about code — it's about solving real problems, learning continuously, and building solutions that create impact."_
+- Analista de Sistemas com foco em **TOTVS Protheus**
+- Evolução para vagas de analista Protheus pleno
+- Oportunidades que combinem ERP, regra de negócio e desenvolvimento
 
 ---
 
-⭐ Open to opportunities, collaborations, and new challenges in technology.
+## 💡 Perfil profissional
 
-## 🐍 Contribution Snake
+Estou na reta final da graduação em **Análise e Desenvolvimento de Sistemas** e construindo minha trajetória em sistemas corporativos por meio de projetos práticos, aprendizado contínuo e experiência real em suporte.
+
+Tenho interesse especial em entender como ambiente, dicionário de dados, regra de negócio, tela e consulta se conectam, e em transformar esse entendimento em soluções confiáveis para os usuários.
+
+---
+
+## 💭 Filosofia
+
+> _"Tecnologia não é só código — é resolver problemas reais, aprender continuamente e construir soluções que geram impacto."_
+
+---
+
+⭐ Aberta a oportunidades, colaborações e novos desafios em tecnologia.
+
+## 🐍 Cobrinha de contribuições
 
 ![snake gif](https://github.com/SamaraMelo299/SamaraMelo299/blob/output/github-contribution-grid-snake.svg)
